@@ -1,16 +1,47 @@
-# React + Vite
+# 🌌 My AI Tools List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A curated, interactive directory of essential AI and developer tools. This project features a beautiful dark-mode aesthetic with an interactive network background, dynamic bento-box layouts, and a structural connections diagram.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dynamic Bento Grid:** A responsive and interactive UI that highlights tools with sleek hover spotlights and glassmorphic modals.
+- **Connections Diagram:** An integrated ReactFlow diagram mapping out how various AI, hosting, and backend services connect in a modern tech stack.
+- **Interactive Background:** A custom HTML5 Canvas background featuring a dark network aesthetic with interactive particle connections.
+- **Categorization & Search:** Instantly filter tools by categories (Local AI, Agentic IDE, Audio, etc.) or search directly by name.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework:** React + Vite
+- **Styling:** Custom CSS (Dark Mode Base with Cyan Accents)
+- **Diagrams:** `@xyflow/react` (ReactFlow)
+- **Animations:** `framer-motion`
+- **Icons:** `lucide-react`
+- **Deployment:** Cloudflare Pages (and Firebase Hosting)
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To run this project locally, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/skylux6-cell/ai-tools-directory.git
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   cd ai-tools-directory
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+## 🔗 Live Demo
+Check out the live deployment here: [https://my-ai-tools-list.pages.dev](https://my-ai-tools-list.pages.dev)
