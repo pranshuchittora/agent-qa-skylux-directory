@@ -158,5 +158,15 @@ export const aiTools = [
     freeTier: 'Basic tier with limited daily credits for generating a few songs.',
     paidTier: 'Pro and Premier plans offer more credits, commercial terms, and faster generation.',
     isUsedByMe: true
+  },
+  {
+    id: 17,
+    name: 'Agent QA',
+    description: 'A task-based QA harness and MCP server for testing web and mobile application workflows.',
+    category: 'Testing & QA',
+    url: 'https://github.com/vostride/agent-qa',
+    freeTier: 'The npm package is available without an Agent QA subscription under FSL-1.1-ALv2 (source-available, not OSI open source); each release converts to Apache-2.0 after two years.',
+    paidTier: 'Agent QA has no separate paid tier; configured model, browser, or device providers may charge separately.',
+    isUsedByMe: false
   }
 ];

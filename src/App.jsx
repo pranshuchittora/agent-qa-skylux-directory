@@ -50,7 +50,7 @@ function App() {
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [selectedTool, setSelectedTool] = useState(null);
 
-  const categories = ['All', 'Hosting & Deployment', 'Backend & Data', 'Auth', 'Product Analytics', 'Agentic IDE', 'Design', 'Audio', 'Local AI'];
+  const categories = ['All', 'Hosting & Deployment', 'Backend & Data', 'Auth', 'Product Analytics', 'Agentic IDE', 'Testing & QA', 'Design', 'Audio', 'Local AI'];
 
   const filteredTools = useMemo(() => {
     return aiTools.filter(tool => {
